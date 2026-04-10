@@ -1,8 +1,10 @@
 ---
 name: vision-one-threat-intel
+version: 1.0.0
 description: "Query TrendAI Vision One threat intelligence. Use when: looking up IOCs (IP, domain, hash, URL, email), checking threat feeds, reading intelligence reports, managing suspicious objects, or hunting threats by industry/campaign/actor/CVE. Triggers on: threat intel, IOC lookup, threat feed, suspicious object, Vision One, TrendAI, threat hunting, indicator of compromise."
+license: MIT
 user-invocable: true
-metadata: {"openclaw":{"requires":{"env":["VISION_ONE_API_KEY"],"bins":["python3"]},"primaryEnv":"VISION_ONE_API_KEY","emoji":"🔍"}}
+metadata: {"openclaw":{"requires":{"env":["VISION_ONE_API_KEY"],"bins":["python3"]},"primaryEnv":"VISION_ONE_API_KEY","emoji":"🔍","homepage":"https://github.com/andresark/agentic-threat-intel"}}
 ---
 
 # TrendAI Vision One Threat Intelligence
